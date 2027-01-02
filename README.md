@@ -1,6 +1,6 @@
 # Privacy Policy — Boriya (보리야)
 **Effective date:** December 21, 2026  
-**Last updated:** December 26, 2026
+**Last updated:** January 3, 2027
 
 **Boriya** ("the app", "we", "us") is an independent Android app that connects to compatible Bluetooth smart glasses and uses AI services that you configure yourself to provide live interpretation, live captions, and photo Q&A. The app is not affiliated with, endorsed by, or sponsored by the manufacturer of any smart glasses it is compatible with.
 
@@ -13,7 +13,7 @@ We do not run a server and we do not have an account system. We do not receive o
 * **Microphone (`RECORD_AUDIO`)** — to hear your speech for speech-to-text, live interpretation, voice questions, and stop commands. Audio is captured only while a feature that listens is active.
 * **Bluetooth (`BLUETOOTH_SCAN`, `BLUETOOTH_CONNECT`, `BLUETOOTH_ADMIN` on older Android versions)** — to find, pair with, connect to, and exchange data with your glasses, and to route audio to them.
 * **Camera (`CAMERA`) and photos (`READ_MEDIA_IMAGES` / photo picker)** — only when you take or choose a photo for vision Q&A and image translation.
-* **Location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`) — optional.** Used to show weather for your current area when you allow it. On Android 11 and lower, the system may also require location permission for Bluetooth scanning. The app does not keep a location history.
+* **Location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`) — optional.** Used to show weather for your current area and to answer requests about places near you (for example nearby restaurants or shops) when you ask. The place search is sent from your device to the AI service you configured. On Android 11 and lower, the system may also require location permission for Bluetooth scanning. The app does not keep a location history.
 * **Notifications (`POST_NOTIFICATIONS`)** — to show ongoing status while interpretation is running.
 * **Battery optimization exemption (optional)** — to keep listening while the screen is off.
 
